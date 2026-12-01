@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f8;
+    color: #263238;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.container {
+    width: min(100% - 32px, 1000px);
+    margin: 0 auto;
+}
+
+.page-header {
+    padding: 24px 0;
+}
+
+.brand {
+    color: #20364b;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.content-card {
+    margin: 18px 0 40px;
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e2e7eb;
+    border-radius: 8px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    margin: 0 0 8px;
+    color: #20364b;
+    font-size: 25px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #687782;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #e8ecef;
+}
+
+th {
+    background: #f7f9fa;
+    color: #465866;
+    font-weight: 600;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.button-primary {
+    background: #245b78;
+    color: #fff;
+}
+
+.button-edit {
+    background: #e8f1f6;
+    color: #245b78;
+}
+
+.button-delete {
+    background: #fbeaea;
+    color: #a52d2d;
+}
+
+.button-secondary {
+    background: #edf0f2;
+    color: #34434d;
+}
+
+.form-card {
+    max-width: 620px;
+}
+
+.form-card h1 {
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cfd8de;
+    border-radius: 5px;
+    background: #fff;
+    color: #263238;
+    font: inherit;
+}
+
+.form-control:focus {
+    outline: 2px solid #c6dce8;
+    border-color: #245b78;
+}
+
+.form-actions {
+    display: flex;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.error {
+    margin: 6px 0 0;
+    color: #b42318;
+    font-size: 13px;
+}
+
+.empty {
+    padding: 24px;
+    color: #687782;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .content-card {
+        padding: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

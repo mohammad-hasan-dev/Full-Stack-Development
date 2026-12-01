@@ -1,0 +1,47 @@
+{% extends 'students/base.html' %}
+
+{% block title %}Students{% endblock %}
+
+{% block content %}
+<section class="content-card">
+    <div class="section-heading">
+        <div>
+            <h1>Students</h1>
+            <p>View and manage student information.</p>
+        </div>
+        <a class="button button-primary" href="{% url 'student_create' %}">Add Student</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for student in students %}
+                <tr>
+                    <td>{{ student.name }}</td>
+                    <td>{{ student.email }}</td>
+                    <td>{{ student.age }}</td>
+                    <td>{{ student.department }}</td>
+                    <td class="actions">
+                        <a class="button button-edit" href="{% url 'student_update' student.pk %}">Edit</a>
+                        <a class="button button-delete" href="{% url 'student_delete' student.pk %}">Delete</a>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td class="empty" colspan="5">No students have been added yet.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}
